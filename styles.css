@@ -1,0 +1,822 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+    line-height: 1.6;
+    /* 1 */
+    -webkit-text-size-adjust: 100%;
+    /* 2 */
+}
+
+body {
+    margin: 0;
+}
+
+main {
+    display: block;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* Grouping content
+     ========================================================================== */
+/**
+   * 1. Correct the inheritance and scaling of font size in all browsers.
+   * 2. Correct the odd `em` font sizing in all browsers.
+   */
+pre {
+    font-family: monospace, monospace;
+    /* 1 */
+    font-size: 1em;
+    /* 2 */
+}
+
+/* Text-level semantics
+     ========================================================================== */
+/**
+   * Remove the gray background on active links in IE 10.
+   */
+a {
+    cursor: pointer;
+    background-color: transparent;
+}
+
+/**
+   * 1. Remove the bottom border in Chrome 57-
+   * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+   */
+abbr[title] {
+    border-bottom: none;
+    /* 1 */
+    text-decoration: underline;
+    /* 2 */
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+    /* 2 */
+}
+
+/**
+   * Add the correct font weight in Chrome, Edge, and Safari.
+   */
+b,
+strong {
+    font-weight: bolder;
+}
+
+/**
+   * 1. Correct the inheritance and scaling of font size in all browsers.
+   * 2. Correct the odd `em` font sizing in all browsers.
+   */
+code,
+kbd,
+samp {
+    font-family: monospace, monospace;
+    /* 1 */
+    font-size: 1em;
+    /* 2 */
+}
+
+/**
+   * Add the correct font size in all browsers.
+   */
+small {
+    font-size: 80%;
+}
+
+/**
+   * Prevent `sub` and `sup` elements from affecting the line height in
+   * all browsers.
+   */
+sub,
+sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+sup {
+    top: -0.5em;
+}
+
+/* Embedded content
+     ========================================================================== */
+/**
+   * Remove the border on images inside links in IE 10.
+   */
+img {
+    border-style: none;
+}
+
+/* Forms
+     ========================================================================== */
+/**
+   * 1. Change the font styles in all browsers.
+   * 2. Remove the margin in Firefox and Safari.
+   */
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: inherit;
+    /* 1 */
+    font-size: 100%;
+    /* 1 */
+    line-height: 1.15;
+    /* 1 */
+    margin: 0;
+    /* 2 */
+}
+
+/**
+   * Show the overflow in IE.
+   * 1. Show the overflow in Edge.
+   */
+button,
+input {
+    /* 1 */
+    overflow: visible;
+}
+
+/**
+   * Remove the inheritance of text transform in Edge, Firefox, and IE.
+   * 1. Remove the inheritance of text transform in Firefox.
+   */
+button,
+select {
+    /* 1 */
+    text-transform: none;
+}
+
+/**
+   * Correct the inability to style clickable types in iOS and Safari.
+   */
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+    -webkit-appearance: button;
+    -moz-appearance: button;
+    appearance: button;
+}
+
+/**
+   * Remove the inner border and padding in Firefox.
+   */
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+    border-style: none;
+    padding: 0;
+}
+
+/**
+   * Restore the focus styles unset by the previous rule.
+   */
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+    outline: 1px dotted ButtonText;
+}
+
+/**
+   * Correct the padding in Firefox.
+   */
+fieldset {
+    padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+   * 1. Correct the text wrapping in Edge and IE.
+   * 2. Correct the color inheritance from `fieldset` elements in IE.
+   * 3. Remove the padding so developers are not caught out when they zero out
+   *    `fieldset` elements in all browsers.
+   */
+legend {
+    box-sizing: border-box;
+    /* 1 */
+    color: inherit;
+    /* 2 */
+    display: table;
+    /* 1 */
+    max-width: 100%;
+    /* 1 */
+    padding: 0;
+    /* 3 */
+    white-space: normal;
+    /* 1 */
+}
+
+/**
+   * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+   */
+progress {
+    vertical-align: baseline;
+}
+
+/**
+   * Remove the default vertical scrollbar in IE 10+.
+   */
+textarea {
+    overflow: auto;
+}
+
+/**
+   * 1. Add the correct box sizing in IE 10.
+   * 2. Remove the padding in IE 10.
+   */
+[type="checkbox"],
+[type="radio"] {
+    box-sizing: border-box;
+    /* 1 */
+    padding: 0;
+    /* 2 */
+}
+
+/**
+   * Correct the cursor style of increment and decrement buttons in Chrome.
+   */
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+    height: auto;
+}
+
+/**
+   * 1. Correct the odd appearance in Chrome and Safari.
+   * 2. Correct the outline style in Safari.
+   */
+[type="search"] {
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    appearance: textfield;
+    /* 1 */
+    outline-offset: -2px;
+    /* 2 */
+}
+
+/**
+   * Remove the inner padding in Chrome and Safari on macOS.
+   */
+[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+
+/**
+   * 1. Correct the inability to style clickable types in iOS and Safari.
+   * 2. Change font properties to `inherit` in Safari.
+   */
+::-webkit-file-upload-button {
+    -webkit-appearance: button;
+    /* 1 */
+    font: inherit;
+    /* 2 */
+}
+
+/* Interactive
+     ========================================================================== */
+/*
+   * Add the correct display in Edge, IE 10+, and Firefox.
+   */
+details {
+    display: block;
+}
+
+/*
+   * Add the correct display in all browsers.
+   */
+summary {
+    display: list-item;
+}
+
+/* Misc
+     ========================================================================== */
+/**
+   * Add the correct display in IE 10+.
+   */
+template {
+    display: none;
+}
+
+/**
+   * Add the correct display in IE 10.
+   */
+[hidden] {
+    display: none;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+textarea,
+button,
+input {
+    font-weight: inherit;
+    font-size: inherit;
+    color: inherit;
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+    background-color: inherit;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    min-width: 320px;
+    line-height: 1.4;
+    scroll-behavior: smooth;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ol,
+ul,
+li {
+    list-style: none;
+}
+
+img {
+    vertical-align: top;
+    /* прибирає фантомний відступ*/
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: inherit;
+    font-size: inherit;
+}
+
+body {
+    margin: 0;
+}
+
+[class*="__container"] {
+    max-width: 1400px;
+    /*your container + padding if it is*/
+    margin: 0 auto;
+    /*central content*/
+    padding: 0 15px;
+    /*your container + padding*/
+}
+
+.test2323 {
+    /* only with mediaquery */
+    padding: calc(10px + 30 * (100vw - 320px) / 680);
+    /* Adaptive paddins inside container*/
+    font-size: calc(30px + 10 * (100vw - 320px) / 680);
+    /* мінімальне число + (початкове число - мінімальне) * (ширина екрану - мінімальна ширина) / (ширину обмежуючого контейнеру - мінімальна ширина)                     m dis                          */
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Fero-Block ==================================================================== */
+
+.hero {
+    width: 100%;
+    height: 80vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.7)),
+        url(./src/img/rozpis-cg.jpg) no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 80px;
+    opacity: 0;
+    transition: all 0.3s ease-out;
+}
+.hero-box {
+    color: #fff;
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 350px;
+}
+.hero-box .hero-box__title {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    width: 100%;
+    font-size: 54px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    opacity: 0;
+    transition: all 2s ease;
+}
+.hero-box__title .lines {
+    display: block;
+    position: relative;
+    align-self: center;
+}
+.hero-box__title .lines::before {
+    content: "";
+    width: 80px;
+    height: 1px;
+    background-color: #fff;
+    position: absolute;
+    left: -800px;
+    top: calc(50% - 1px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.hero-box__title .lines::after {
+    content: "";
+    width: 80px;
+    height: 1px;
+    background-color: #fff;
+    position: absolute;
+    right: -800px;
+    top: calc(50% - 1px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.hero-box .hero-box__date {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+    opacity: 0;
+    transition: all 2s ease;
+}
+.hero.active {
+    opacity: 1;
+}
+.hero.active .hero-box__title {
+    opacity: 1;
+}
+.hero.active .hero-box__date {
+    opacity: 1;
+}
+.hero.active .hero-box__title .lines::before {
+    left: -100px; /* Приїжджає ближче до тексту */
+    opacity: 1;
+}
+
+.hero.active .hero-box__title .lines::after {
+    right: -100px; /* Приїжджає ближче до тексту */
+    opacity: 1;
+}
+
+/* Secound block ================================================================================ */
+
+.text-invitation {
+    padding: 50px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.text-invitation__title {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 46px;
+    color: #3f442e;
+    text-align: center;
+    position: relative;
+    transition: all 1s ease;
+    top: 100px;
+    opacity: 0;
+}
+.text-invitation.active .text-invitation__title {
+    top: 0;
+    opacity: 1;
+}
+.text-invitation__desc {
+    font-family: "Great Vibes", cursive;
+    font-size: 32px;
+    text-align: center;
+    color: #3f442e;
+    position: relative;
+    transition: all 1s ease;
+    top: 100px;
+    opacity: 0;
+}
+.text-invitation.active .text-invitation__desc {
+    top: 0;
+    opacity: 1;
+}
+.text-invitation__desc-bold {
+    font-weight: 600;
+    display: flex;
+    font-size: 40px;
+    gap: 15px;
+}
+.text-invitation.active .text-invitation__desc-bold {
+    transition-delay: 0.3s;
+}
+.pearl {
+    width: 10px;
+    height: 10px;
+    background-color: #3f442e;
+    border-radius: 50%;
+    position: relative;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 1s ease;
+}
+.text-invitation.active .pearl {
+    opacity: 1;
+    transform: scale(1);
+}
+.pearl::before {
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #3f442e;
+    position: absolute;
+    left: -800px;
+    top: calc(50% - 2px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.pearl::after {
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #3f442e;
+    position: absolute;
+    right: -800px;
+    top: calc(50% - 2px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.text-invitation.active .pearl::before {
+    left: -120px;
+    opacity: 1;
+    transition-delay: 0.5s;
+}
+.text-invitation.active .pearl::after {
+    right: -120px;
+    opacity: 1;
+    transition-delay: 0.5s;
+}
+
+/* Third block ========================================================================== */
+
+.program {
+    background-color: #4d5338;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.3);
+}
+.program-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    font-size: 22px;
+    color: #fff;
+}
+.program-box__item {
+    display: flex;
+    gap: 50px;
+    position: relative;
+    transition: all 1s ease;
+    top: 100px;
+    opacity: 0;
+}
+.program.active .program-box__item {
+    top: 0;
+    opacity: 1;
+}
+.program-box__desc {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.program-box__desc-text {
+    font-size: 20px;
+}
+.program-box__desc-link {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: #9da191;
+    width: fit-content;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+.program-box__desc-link:hover {
+    background: #93a267;
+}
+.pearl-white {
+    width: 10px;
+    height: 10px;
+    background-color: #ffff;
+    border-radius: 50%;
+    position: relative;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 1s ease;
+    margin-top: 50px;
+}
+.pearl-white-top {
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+.program.active .pearl-white {
+    opacity: 1;
+    transform: scale(1);
+}
+.pearl-white::before {
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #ffff;
+    position: absolute;
+    left: -800px;
+    top: calc(50% - 2px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.pearl-white::after {
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #ffff;
+    position: absolute;
+    right: -800px;
+    top: calc(50% - 2px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.program.active .pearl-white::before {
+    left: -120px;
+    opacity: 1;
+    transition-delay: 0.5s;
+}
+.program.active .pearl-white::after {
+    right: -120px;
+    opacity: 1;
+    transition-delay: 0.5s;
+}
+
+/* Last block =================================================================================================== */
+
+.last-photo {
+    padding: 10px 0;
+    width: 100%;
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url(./src/img/rozpis-2.jpg) no-repeat center center;
+    background-size: cover;
+    transition: all 0.8s ease;
+    opacity: 0;
+}
+.last-photo__title {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 32px;
+    text-align: center;
+    color: #ffff;
+    position: relative;
+    transform: scale(0);
+    transition: all 0.8s ease;
+}
+.last-photo.active {
+    opacity: 1;
+}
+.last-photo.active .last-photo__title {
+    transform: scale(1);
+    transition-delay: 0.5s;
+}
